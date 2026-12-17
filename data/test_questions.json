@@ -1,0 +1,55 @@
+
+[
+    {
+        "question_id": "Q01",
+        "question": "What was the total global renewable energy capacity at the end of 2024?",
+        "answer_type": "available",
+        "expected_documents": ["DOC02", "DOC03"]
+    },
+    {
+        "question_id": "Q02",
+        "question": "What was the global solar PV capacity in 2024 and how much did installation costs change?",
+        "answer_type": "partially_available",
+        "expected_documents": ["DOC02", "DOC03"]
+    },
+    {
+        "question_id": "Q03",
+        "question": "What will the exact global renewable energy capacity be in 2045?",
+        "answer_type": "unavailable",
+        "expected_documents": []
+    },
+    
+{
+    "question_id": "Q04",
+    "question": "Why might different IRENA reports show different global renewable capacity figures for 2024?",
+    "answer_type": "unavailable",
+    "expected_documents": []
+},
+
+    {
+        "question_id": "Q05",
+        "question": "What are the main technologies used to generate renewable energy?",
+        "answer_type": "available",
+        "expected_documents": ["DOC01", "DOC02"]
+    },
+    {
+        "question_id": "Q06",
+        "question": "What will the exact electricity bill of a Sri Lankan household be in 2035?",
+        "answer_type": "unavailable",
+        "expected_documents": []
+    },
+    {
+        "question_id": "Q07",
+        "question": "How much renewable energy capacity was added globally in 2024, and what was the average installation cost?",
+        "answer_type": "partially_available",
+        "expected_documents": ["DOC02", "DOC03"]
+    },
+    
+{
+    "question_id": "Q08",
+    "question": "How do the IEA renewable energy forecasts in the 2024 and 2025 reports compare?",
+    "answer_type": "partially_available",
+    "expected_documents": ["DOC01", "DOC04"]
+}
+
+]
